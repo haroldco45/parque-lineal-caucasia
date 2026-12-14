@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T00:02:03.699Z",
+ "actualizado": "2026-12-14T14:42:41.199Z",
  "noticias": [
   {
    "titulo": "Líder comunitario fue asesinado a disparos en zona rural de Caucasia",
@@ -602,6 +602,14 @@
    "imagen": null
   },
   {
+   "titulo": "Toque de queda en Caucasia, Antioquia, tras primer caso de Covid-19",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHRhSTdWR09OMVhIVmgzVk4wUGtIekgzeG5Sblgxb2NUZmgyU1JmejN3SlBxdi0xWkhROWFDODlYR2VDR2lRN2NoTWZPTmV5Yk9LWWd5TGFXdDFpZUNYdmNRY19WRnAxM2twd1dRdDVHNFROSE5hejVvV0I2LXV0bXlLbUJTb3FITmFNWEp3RGVINktrX1IxNWM5bGp3MTRtUV9KZkpabFJwY1XSAasBQVVfeXFMT1NZa1h6bnZZT0JRdkI5MjMzcmxmQTY0S01LTXZscVpwUnFTb3hBTXkyejBPbVFwblgtbHk4V1dmV0phT0RMM2VlRW1BNzhUbUNrSUJNLWNJaTJ0NHRfUC1aVUlOdlViOUptSUg5R1RYVzZjdGJrSUdLTVluRW02V2c2Tlg0MnFIaWZoXy02aGQxS2F3OVdIRFgxdV8ySVdiQWJVWG5YbnpPV3dJ?oc=5",
+   "fecha": "2020-05-18T07:00:00.000Z",
+   "fuente": "La FM",
+   "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHRhSTdWR09OMVhIVmgzVk4wUGtIekgzeG5Sblgxb2NUZmgyU1JmejN3SlBxdi0xWkhROWFDODlYR2VDR2lRN2NoTWZPTmV5Yk9LWWd5TGFXdDFpZUNYdmNRY19WRnAxM2twd1dRdDVHNFROSE5hejVvV0I2LXV0bXlLbUJTb3FITmFNWEp3RGVINktrX1IxNWM5bGp3MTRtUV9KZkpabFJwY1XSAasBQVVfeXFMT1NZa1",
+   "imagen": null
+  },
+  {
    "titulo": "El lío que impidió posesión del alcalde de Caucasia, Leiderman Ortiz",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT0dndk4ybWo1ZndkMWxuampOZ2Y2Ulh3QkJuNUg5MDRjQU9MZlh2WjNSZEhiS09MdW5aWjJNcnd4M0FmMG9UVzQwcWlyaXFBeGJxalNlcHJhai1ldXpWVzdDNEMwbEk1cDM4ZTdXNU0tNnV5N0JXZWJWMWVqWVhna083WkdMTEU5MV9xN0xxQVdNOElDSDZBajJST0xXeFFlbm9zTHVGVWFUdmvSAbABQVVfeXFMTkhsQWs5bFYxSlNGQ0c1RE93ekVFWUJ4dkJ0YS1ydGRWcDk4aHNPaUxsNUNvamUtdWZYNy0tcWM1VHBuOVFSZ2hrVFJ2VnUxNkZPMm9nU0wzVk1DeGdQUWowMDgwZThadW43eklUV1dJN1I1b3BiNHRLUWZnQjBKQjN0WHJsX25pbG1KQW9mSTNzdjFYQ1JDTUM2MnpiV1djMTJWZzk3cDJkQ1o1T2NQTng?oc=5",
    "fecha": "2020-01-03T08:00:00.000Z",
@@ -631,14 +639,6 @@
    "fecha": "2018-03-13T07:00:00.000Z",
    "fuente": "El Tiempo",
    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdzFRYUhmeHF2enc4YlZxUVVkeUZXanlHR2N0aGNnMGRocHltY3Q5aGhCZ2RqZUJKX1NMRDhRZUhGcXZXY2xINEZSbWlHdERsd2JTc3NaLUIzazJlcGdodTBDU2VZaXp4YlVpVk13bFh5bDNoMjR4YWxHUlJweE50T1FrVV9zZDI0aUJweVlwTG5MYXVFRXJGSUY1bUpiZF9rUnp1aUU5c3RKU3lqYnZlZTNCTXRJRXM3b1",
-   "imagen": null
-  },
-  {
-   "titulo": "Balacera en Caucasia, Antioquia, deja cinco muertos",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzl5V3duakNKMTV4OVk5ajI2X2UxQWhqMUhJWWhPUnN4N3VKek9vMTZfNGNfa08zN0JpNURURG5aSkhCeUlSRnJsVzhodFlSdWc1UHlkRVpYc19YODNWWUhXOE4tVFZCX19xMWRBbmliUzFFanp0T0o5NVpuNEE0ZHg4Zk1jOHFXSFlXUGNNZURuQTl5azFhWjRfdmZoempIN3ppQzNoTdIBrAFBVV95cUxPSS0wX04wT2hEUE41M2NKQ1JkUVdIVEtKWnE5X1JNa1NVSFJac2lxRE1GaWRnMzc4YVFtZF9aS2lHbGdXV0VGX2diS1F0d2JnZU5JenpuVEY0N2NveGJDQlJ3NTNTNEZNUFBaTTQzbDN1ZHJxSVJCUEt5anJWb2xLM0xkeE5VLU5kU2Y5b0VuUVpTY3d5MGhGVjJJMjNpY3hvWG1PVG1LZjdGcWt6?oc=5",
-   "fecha": "2017-10-08T07:00:00.000Z",
-   "fuente": "El Tiempo",
-   "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzl5V3duakNKMTV4OVk5ajI2X2UxQWhqMUhJWWhPUnN4N3VKek9vMTZfNGNfa08zN0JpNURURG5aSkhCeUlSRnJsVzhodFlSdWc1UHlkRVpYc19YODNWWUhXOE4tVFZCX19xMWRBbmliUzFFanp0T0o5NVpuNEE0ZHg4Zk1jOHFXSFlXUGNNZURuQTl5azFhWjRfdmZoempIN3ppQzNoTdIBrAFBVV95cUxPSS0wX04wT2",
    "imagen": null
   }
  ]
