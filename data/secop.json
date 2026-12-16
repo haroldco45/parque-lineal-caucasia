@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-16T05:36:43.301Z",
+ "hora": "2026-12-16T16:44:50.164Z",
  "contrato": null,
  "proceso": {
   "entidad": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
@@ -50,7 +50,7 @@
   "estado_de_apertura_del_proceso": "Abierto",
   "tipo_de_contrato": "Obra",
   "subtipo_de_contrato": "No Definido",
-  "categorias_adicionales": "No definido",
+  "categorias_adicionales": "V1.80101600",
   "urlproceso": {
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11089876"
   },
