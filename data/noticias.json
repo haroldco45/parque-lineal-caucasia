@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:20:10.096Z",
+ "actualizado": "2026-12-17T16:48:03.271Z",
  "noticias": [
   {
    "titulo": "Líder comunitario fue asesinado a disparos en zona rural de Caucasia",
@@ -119,6 +119,14 @@
    "fecha": "2026-08-18T07:00:00.000Z",
    "fuente": "Alerta",
    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeDBzM3ZzbnlyU2JjWkFVeEhGUkduYmZ3bjVVeTFNSllnTWFVMjVUVlNJVjktUmJCdTVFemViUmdxekVGUElPQThRMnJRcW1hTnkxYUl6N2ttNWtwQllxWDNXNHNDcElfejdLb0Z6TUltU2R5LV9kTU8tSjQzcVVKZTFPcjQtQkhxZUFiSTJsUnFNWFZkY1VmWEVnd0pKelZUYi1paGRkRW9ESktxTWlBWnZLbnNrNWxOWE",
+   "imagen": null
+  },
+  {
+   "titulo": "Subintendente de la Dijín fue asesinado en hechos confusos en Caucasia, Antioquia",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZhaXJ0ODFaaWtVcjFHNXM3X0xnQnBkQkxmZVhMSDNfYlRSbElVdGZ5MHktWFhpd1p6ajVvUjlVV2tjdmQtQlFVb1d4NFVDaVpSUGI4U29Oc25ZRjQ2bmU2VWE2ZS1QSnRoODRIdmxmbzg2SHpXQmVhZ243RkROaDhYWmoycjJLSlQwYUVRTTBJSE01dHlHMXFNUXBFT3BodGZ3OG1GMXpkdmNORXdlUjdYVmZwUdIBygFBVV95cUxNRlJ4MDl5NWV2bnJacU9CRzRVUWRpYjVKd0wxZ0RYNEt3SGtrWllVS3RSd3JfVi1DQ0gwUkJudXI5TUl4MVZNd3dPTW9zR3dOa016eHNMekJWakRRVjAyVjRVTGV2ajJfWnF0aUhya1hKWm84Qks4Rkt3RzZETUc5OHRXZFNLNkNVLW81OWpNWHJsX0x5ZmJsNmJEWUo0ekFTTzBVVUhEUTlpcERXdmFIMjRJOHd3eGR4SF9xNk1fZzZzb0lXX1YyX3hR?oc=5",
+   "fecha": "2026-06-26T07:00:00.000Z",
+   "fuente": "Caracol Radio",
+   "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZhaXJ0ODFaaWtVcjFHNXM3X0xnQnBkQkxmZVhMSDNfYlRSbElVdGZ5MHktWFhpd1p6ajVvUjlVV2tjdmQtQlFVb1d4NFVDaVpSUGI4U29Oc25ZRjQ2bmU2VWE2ZS1QSnRoODRIdmxmbzg2SHpXQmVhZ243RkROaDhYWmoycjJLSlQwYUVRTTBJSE01dHlHMXFNUXBFT3BodGZ3OG1GMXpkdmNORXdlUjdYVmZwUdIByg",
    "imagen": null
   },
   {
@@ -626,19 +634,11 @@
    "imagen": null
   },
   {
-   "titulo": "El hospital de Caucasia ya está listo, en pocos días será inaugurado",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2hKMzJwTUIyanNMUGtOemc2UXB6ZzZ2Wi04YlVfcHBLYVNvNnBFYk5wQkg3R2twaXVQRXl4eW1LXzN0eFVlM2ZUU3g4QndGdkcySjgyMVhwXzlzY1Z0SkRTWnU3VVFXM09FYWhxcDMxRlBxYTUzdDAzSUtvYktYM2pvWGRteHpfMEFjTHNGTllXbFdaeFVtQlV3TU1WN3p3WkdCZEthSlFrQQ?oc=5",
-   "fecha": "2019-05-17T07:00:00.000Z",
-   "fuente": "Minuto30",
-   "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2hKMzJwTUIyanNMUGtOemc2UXB6ZzZ2Wi04YlVfcHBLYVNvNnBFYk5wQkg3R2twaXVQRXl4eW1LXzN0eFVlM2ZUU3g4QndGdkcySjgyMVhwXzlzY1Z0SkRTWnU3VVFXM09FYWhxcDMxRlBxYTUzdDAzSUtvYktYM2pvWGRteHpfMEFjTHNGTllXbFdaeFVtQlV3TU1WN3p3WkdCZEthSlFrQQ?oc=5\" target=\"_blan",
-   "imagen": null
-  },
-  {
-   "titulo": "Alcaldía de Caucasia conmina a la población a evacuar",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fUDlfTEh6cmlKRnktN0UwMVBmcUl2bkVuY0NtVW9EVDRDUmozTkpqcG9JNklNMGstdHp3VEhhNlBncjVISUJ6RFQ5ZE5BRTZTRk8ybllDUUJVdHpDQ0xvVm1YUXZTVTMzbmZ0aG44c0E4WXJfSHJzRmx4MlZuUdIBkgFBVV95cUxNRXAtM3RtZGFSN2pLcjJQbEVsRzZCT2hmSVR6VUV2dG5qODRVeEE1SFA1UnM3ZFQwMVNPU1NMNmVJSG41Nkh3ODN3MjJRWW0xMXdOTXlzY3V6VWJkSHBPS3Nxb3JvV1VFSlN0T1pSUC0tS3ZNSm4tNlRqR1pYWUJqT0hfNEpnZGItcndxVkZLSkwxUQ?oc=5",
-   "fecha": "2018-05-19T07:00:00.000Z",
-   "fuente": "Caracol Radio",
-   "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5fUDlfTEh6cmlKRnktN0UwMVBmcUl2bkVuY0NtVW9EVDRDUmozTkpqcG9JNklNMGstdHp3VEhhNlBncjVISUJ6RFQ5ZE5BRTZTRk8ybllDUUJVdHpDQ0xvVm1YUXZTVTMzbmZ0aG44c0E4WXJfSHJzRmx4MlZuUdIBkgFBVV95cUxNRXAtM3RtZGFSN2pLcjJQbEVsRzZCT2hmSVR6VUV2dG5qODRVeEE1SFA1UnM3ZFQwMV",
+   "titulo": "Propuestas de los candidatos de Cáceres, Caucasia, Nechí, El Bagre, Tarazá y Zaragoza",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWpVOUdqdGxyT1Y2em9CdTNvWnRQUXNQbEJ6RVFkQ2ZNQkJ4Tm5aZTZKZ2ZyOUpFRUZYUTFtSnFicm5HQm1PRU5HZGNaLVE0U05DcG9HaTVoV0hUcWlEVkhUVkR1WWpORHJQcGdLX3VadVBRNWpPOVdScExOdHVrMjEwUnpFb1FaLVY0alNaMzZGZUFpS3dSOGdqYVQwOFlRZGhsLW56SFc4OThCR0x5Wk43Vm8zTVZEbGtoNkNuQk1ydWF0MWZuSnQ4Mk1xbF9FNDln?oc=5",
+   "fecha": "2019-09-25T07:00:00.000Z",
+   "fuente": "El Colombiano",
+   "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWpVOUdqdGxyT1Y2em9CdTNvWnRQUXNQbEJ6RVFkQ2ZNQkJ4Tm5aZTZKZ2ZyOUpFRUZYUTFtSnFicm5HQm1PRU5HZGNaLVE0U05DcG9HaTVoV0hUcWlEVkhUVkR1WWpORHJQcGdLX3VadVBRNWpPOVdScExOdHVrMjEwUnpFb1FaLVY0alNaMzZGZUFpS3dSOGdqYVQwOFlRZGhsLW56SFc4OThCR0x5Wk43Vm8zTVZEbG",
    "imagen": null
   }
  ]
