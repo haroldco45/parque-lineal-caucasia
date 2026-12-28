@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T00:42:08.983Z",
+ "actualizado": "2026-12-28T07:45:28.120Z",
  "noticias": [
   {
    "titulo": "Caucasia impulsa la econom&#237;a de 200 familias ganaderas con inversi&#243;n superior a $25.718 millones",
@@ -562,6 +562,14 @@
    "imagen": null
   },
   {
+   "titulo": "Tres heridos y m&#250;ltiples destrozos en la Alcald&#237;a deja asonada en Caucasia, Antioquia",
+   "url": "https://www.semana.com/nacion/medellin/articulo/tres-heridos-y-multiples-destrozos-en-la-alcaldia-deja-asonada-en-caucasia-antioquia/202356/",
+   "fecha": "2023-03-04T04:06:00.000Z",
+   "fuente": "Semana",
+   "resumen": "Este s&#225;bado se realizar&#225; un consejo de seguridad. En medio del paro minero que se presenta en dos subregiones de Antioquia, en las &#250;ltimas horas se present&#243; una nueva asonada en el municipio de ...",
+   "imagen": null
+  },
+  {
    "titulo": "Destruyen Alcald&#237;a de Caucasia en medio de protestas por paro minero; los da&#241;os son incalculables",
    "url": "https://www.semana.com/nacion/medellin/articulo/destruyen-alcaldia-de-caucasia-en-medio-de-protestas-por-paro-minero-los-danos-son-incalculables/202338/",
    "fecha": "2023-03-03T17:49:00.000Z",
@@ -631,14 +639,6 @@
    "fecha": "2022-04-12T07:00:00.000Z",
    "fuente": "Teleantioquia",
    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHNJLXl6Y0lMN21abFZUbkJBRmNUOXFRZDBTTUZQUEg0WUYzbWEyaWlBOUF5ZVZJVzRPSkRtRmZaZ3BoOTFsUWlMZUNHbURyUk9GV2J6NUMwX1hzRkFkdm5URlljQW94VXQ2bzc3WmljbFlKWmdBbGs0SW1uNGZ6N9IBjAFBVV95cUxNOUktWnBIZmdzdjROSW5BZ0xJektpcFF3cXl6X2tUaTYwNHdjalRNVjNxWTZIc3",
-   "imagen": null
-  },
-  {
-   "titulo": "Caucasia en Antioquia se encuentra en alerta por creciente del r&#237;o Cauca",
-   "url": "https://www.semana.com/nacion/articulo/caucasia-en-antioquia-se-encuentra-en-alerta-por-creciente-del-rio-cauca/202243/",
-   "fecha": "2022-04-12T05:54:00.000Z",
-   "fuente": "Semana",
-   "resumen": "“Es imposible detener el paso agigantado que viene afectando la naturaleza”, se&#241;al&#243; el mandatario local a la comunidad del sector antioque&#241;o. Siga las noticias que marcan la agenda del pa&#237;s en ...",
    "imagen": null
   }
  ]
